@@ -19,7 +19,7 @@
 
 I'm an AI engineer focused on agent harnesses, memory architectures, and AI security. Currently, I work remotely at **Galactic24Trip**, building production AI agents, recommendation systems, evaluation pipelines, and runtime security guardrails.
 
-Previously, I built the core agent harness and hybrid memory layer (vector store + knowledge graph) for **KortexMail** so assistants retain long-term context across sessions. Building systems that persist memory and execute tools got me focused on how they break—leading into my current research on **multi-turn LLM jailbreak classification** and deepening my hands-on work in **ML and Reinforcement Learning**.
+Previously, I built the core agent harness and hybrid memory layer (vector store + knowledge graph) for **KortexMail** so assistants retain long-term context across sessions. Building systems that persist memory and execute tools got me focused on how they break, leading into my current research on **multi-turn LLM jailbreak classification** and deepening my hands-on work in **ML and Reinforcement Learning**.
 
 ### What I Build & Research
 
